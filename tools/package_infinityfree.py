@@ -9,7 +9,7 @@ files += [f"api/{name}.php" for name in (
     "auth", "avatar", "dashboard", "messages", "notifications",
     "profile", "requests", "skills",
 )]
-files += ["assets/campus-exchange.webp"]
+files += ["assets/campus-exchange.webp", "assets/skillverse-preview.jpg"]
 files += ["assets/fonts/" + name for name in (
     "sans.woff2", "serif-normal.woff2", "serif-italic.woff2",
     "dmsans-LICENSE.txt", "instrumentserif-LICENSE.txt",
