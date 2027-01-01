@@ -2,11 +2,13 @@
 
 # SkillVerse
 
-**PEER-TO-PEER &nbsp; · &nbsp; CAMPUS LEARNING**
+**BCA 4th Semester Project &nbsp; · &nbsp; Peer-to-Peer Campus Learning**
 
 ### Share what you know. Learn what you love.
 
 A skill exchange for college students who want to learn from each other.
+
+**[Visit the live site ↗](https://skillverse.free.je/)**
 
 [The idea](#the-idea) &nbsp; · &nbsp; [How it works](#how-it-works) &nbsp; · &nbsp; [Guest access](#guest-access) &nbsp; · &nbsp; [Tech stack](#tech-stack)
 
