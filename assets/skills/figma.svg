@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+<title>Web Design with Figma</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#ffeadb"/><stop offset="1" stop-color="#e9a9ae"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".34"/></pattern>
+<filter id="lift" x="-40%" y="-50%" width="180%" height="220%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0b162a" flood-opacity=".19"/></filter>
+</defs>
+<rect width="800" height="400" fill="url(#bg)"/>
+<rect width="800" height="400" fill="url(#grid)"/>
+<g filter="url(#lift)"><g transform="translate(268 92) rotate(4)"><rect x="0" y="0" width="266" height="238" rx="20" fill="#fff" /><rect x="21" y="23" width="224" height="120" rx="10" fill="#f6dbc7" /><circle cx="167" cy="72" r="32" fill="#f77654"/><path d="M21 124Q81 28 149 104T245 79V143H21Z" fill="#6f5fc6"/><rect x="21" y="164" width="130" height="12" rx="6" fill="#182539" /><rect x="21" y="191" width="84" height="9" rx="4" fill="#b8b3be" /></g><g transform="translate(170 132) rotate(-8)"><rect x="0" y="0" width="120" height="164" rx="26" fill="#182539" /><rect x="16" y="16" width="44" height="44" rx="22" fill="#ff6742" /><rect x="60" y="16" width="44" height="44" rx="22" fill="#ff9484" /><rect x="16" y="60" width="44" height="44" rx="22" fill="#b476ff" /><circle cx="82" cy="82" r="22" fill="#64cafa"/><rect x="16" y="104" width="44" height="44" rx="22" fill="#24cea2" /></g><g transform="translate(482 209) rotate(-12)"><path d="M0 0L32 95L49 54L93 41Z" fill="#6646ed" stroke="white" stroke-width="6" stroke-linejoin="round"/></g></g>
+</svg>

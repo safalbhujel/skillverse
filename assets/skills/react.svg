@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+<title>React for Beginners</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d2033"/><stop offset="1" stop-color="#235e81"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".34"/></pattern>
+<filter id="lift" x="-40%" y="-50%" width="180%" height="220%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0b162a" flood-opacity=".19"/></filter>
+</defs>
+<rect width="800" height="400" fill="url(#bg)"/>
+<rect width="800" height="400" fill="url(#grid)"/>
+<g filter="url(#lift)"><g transform="translate(323 222) rotate(0)"><ellipse rx="138" ry="49" transform="rotate(0)" stroke="#66e2ff" stroke-width="10" fill="none"/><ellipse rx="138" ry="49" transform="rotate(60)" stroke="#66e2ff" stroke-width="10" fill="none"/><ellipse rx="138" ry="49" transform="rotate(120)" stroke="#66e2ff" stroke-width="10" fill="none"/><circle cx="0" cy="0" r="24" fill="#66e2ff"/></g><g transform="translate(444 174) rotate(6)"><rect x="0" y="0" width="186" height="107" rx="18" fill="#fff" /><text x="19" y="65" font-family="Consolas,monospace" font-size="30" font-weight="600" fill="#182539">&lt;Task /&gt;</text></g></g>
+</svg>

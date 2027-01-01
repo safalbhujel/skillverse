@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+<title>Java and OOP</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f7ecd8"/><stop offset="1" stop-color="#edb788"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".34"/></pattern>
+<filter id="lift" x="-40%" y="-50%" width="180%" height="220%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0b162a" flood-opacity=".19"/></filter>
+</defs>
+<rect width="800" height="400" fill="url(#bg)"/>
+<rect width="800" height="400" fill="url(#grid)"/>
+<g filter="url(#lift)"><g transform="translate(255 99) rotate(0)"><rect x="0" y="0" width="290" height="82" rx="18" fill="#182539" /><text x="42" y="52" font-family="Consolas,monospace" font-size="29" font-weight="600" fill="#ffbd56">class Course</text></g><path d="M400 169V207H269V243M400 207H531V243" fill="none" stroke="#182539" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(166 240) rotate(0)"><rect x="0" y="0" width="206" height="75" rx="15" fill="#fff" /><circle cx="32" cy="37" r="10" fill="#147b61"/><text x="58" y="48" font-family="Consolas,monospace" font-size="32" font-weight="600" fill="#182539">Math</text></g><g transform="translate(428 240) rotate(0)"><rect x="0" y="0" width="206" height="75" rx="15" fill="#fff" /><circle cx="32" cy="37" r="10" fill="#f77654"/><text x="58" y="48" font-family="Consolas,monospace" font-size="32" font-weight="600" fill="#182539">Java</text></g></g>
+</svg>

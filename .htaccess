@@ -1,0 +1,15 @@
+Require local
+Options -Indexes
+RewriteEngine On
+RewriteRule (^|/)\. - [F]
+RewriteRule ^(config|tests|tools|database)(/|$) - [F,NC]
+RewriteRule ^uploads/avatars/([a-z0-9_.]+)$ api/avatar.php?file=$1 [L,NC]
+RewriteRule ^uploads/avatars/ - [F,NC]
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "same-origin"
+</IfModule>
+<FilesMatch "(?i)\.(sql|md|ini|log|bak|pem|key|env|zip)$|^server\.js$">
+    Require all denied
+</FilesMatch>

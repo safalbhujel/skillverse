@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+<title>PHP and MySQL</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#dfdffb"/><stop offset="1" stop-color="#929fce"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".34"/></pattern>
+<filter id="lift" x="-40%" y="-50%" width="180%" height="220%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0b162a" flood-opacity=".19"/></filter>
+</defs>
+<rect width="800" height="400" fill="url(#bg)"/>
+<rect width="800" height="400" fill="url(#grid)"/>
+<g filter="url(#lift)"><g transform="translate(162 131) rotate(-5)"><rect x="0" y="0" width="312" height="174" rx="18" fill="#182539" /><circle cx="24" cy="21" r="5" fill="#f77654"/><circle cx="41" cy="21" r="5" fill="#ffbd56"/><circle cx="58" cy="21" r="5" fill="#60d5ad"/><text x="26" y="92" font-family="Consolas,monospace" font-size="38" font-weight="600" fill="#64cafa">&lt;?php</text><text x="26" y="137" font-family="Consolas,monospace" font-size="23" font-weight="600" fill="#fff">$db-&gt;query($sql);</text></g><g transform="translate(459 135) rotate(0)"><path d="M0 0v37a88 29 0 0 0 176 0v-37Z" fill="#495b9a"/><ellipse cx="88" cy="0" rx="88" ry="29" fill="#f2f4ff"/><path d="M0 50v37a88 29 0 0 0 176 0v-37Z" fill="#495b9a"/><ellipse cx="88" cy="50" rx="88" ry="29" fill="#8193d5"/><path d="M0 100v37a88 29 0 0 0 176 0v-37Z" fill="#495b9a"/><ellipse cx="88" cy="100" rx="88" ry="29" fill="#8193d5"/><text x="50" y="122" font-family="Consolas,monospace" font-size="34" font-weight="600" fill="#fff">SQL</text></g></g>
+</svg>

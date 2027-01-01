@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+<title>Git and GitHub</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#ffdebf"/><stop offset="1" stop-color="#ee8f73"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".34"/></pattern>
+<filter id="lift" x="-40%" y="-50%" width="180%" height="220%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0b162a" flood-opacity=".19"/></filter>
+</defs>
+<rect width="800" height="400" fill="url(#bg)"/>
+<rect width="800" height="400" fill="url(#grid)"/>
+<g filter="url(#lift)"><g transform="translate(152 101) rotate(-3)"><rect x="0" y="0" width="494" height="213" rx="24" fill="#182539" /><path d="M48 144H444" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M121 144C178 144 145 63 218 63H278C351 63 318 144 389 144" fill="none" stroke="#f77654" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="49" cy="144" r="15" fill="#fff"/><circle cx="49" cy="144" r="8" fill="#182539"/><circle cx="121" cy="144" r="15" fill="#fff"/><circle cx="121" cy="144" r="8" fill="#182539"/><circle cx="257" cy="144" r="15" fill="#fff"/><circle cx="257" cy="144" r="8" fill="#182539"/><circle cx="389" cy="144" r="15" fill="#fff"/><circle cx="389" cy="144" r="8" fill="#182539"/><circle cx="444" cy="144" r="15" fill="#fff"/><circle cx="444" cy="144" r="8" fill="#182539"/><circle cx="218" cy="63" r="15" fill="#f77654"/><circle cx="218" cy="63" r="8" fill="#182539"/><circle cx="278" cy="63" r="15" fill="#f77654"/><circle cx="278" cy="63" r="8" fill="#182539"/></g></g>
+</svg>

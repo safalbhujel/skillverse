@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+<title>SQL and Database Design</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#183b49"/><stop offset="1" stop-color="#397c7a"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".34"/></pattern>
+<filter id="lift" x="-40%" y="-50%" width="180%" height="220%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0b162a" flood-opacity=".19"/></filter>
+</defs>
+<rect width="800" height="400" fill="url(#bg)"/>
+<rect width="800" height="400" fill="url(#grid)"/>
+<g filter="url(#lift)"><path d="M329 195H400V246H470" fill="none" stroke="#f4c784" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(166 108) rotate(0)"><rect x="0" y="0" width="186" height="152" rx="15" fill="#fff" /><rect x="0" y="0" width="186" height="48" rx="14" fill="#147b61" /><rect x="0" y="30" width="186" height="18" rx="0" fill="#147b61" /><text x="18" y="33" font-family="Consolas,monospace" font-size="25" font-weight="600" fill="#fff">books</text><text x="17" y="86" font-family="Consolas,monospace" font-size="20" font-weight="600" fill="#182539">id</text><text x="17" y="125" font-family="Consolas,monospace" font-size="20" font-weight="600" fill="#182539">title</text></g><g transform="translate(450 160) rotate(0)"><rect x="0" y="0" width="186" height="152" rx="15" fill="#fff" /><rect x="0" y="0" width="186" height="48" rx="14" fill="#36547a" /><rect x="0" y="30" width="186" height="18" rx="0" fill="#36547a" /><text x="18" y="33" font-family="Consolas,monospace" font-size="25" font-weight="600" fill="#fff">loans</text><text x="17" y="86" font-family="Consolas,monospace" font-size="20" font-weight="600" fill="#182539">book_id</text><text x="17" y="125" font-family="Consolas,monospace" font-size="20" font-weight="600" fill="#182539">due_date</text></g><circle cx="352" cy="195" r="10" fill="#ffbd56"/><circle cx="450" cy="246" r="10" fill="#ffbd56"/></g>
+</svg>

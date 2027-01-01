@@ -1,0 +1,11 @@
+# Local user uploads are created on demand.
+/uploads/
+/config/hosting.php
+/SkillVerse-InfinityFree.zip
+
+.env
+.env.*
+*.log
+*.bak
+*.pem
+*.key
